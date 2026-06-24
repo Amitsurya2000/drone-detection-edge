@@ -21,10 +21,11 @@ I chose **ONNX + FP16** because:
 
 - [FP32 model](https://drive.google.com/file/d/1zklDwUGl5lXS8Qi8IK-tWw9SRjbrB1MV/view?usp=sharing)
 - [ONNX FP16 model](https://drive.google.com/file/d/1DyOgQJ-7fo2L3ydQ_cPeAojwUgLY_nVi/view?usp=sharing)
+- [Additional model or dataset resource](https://drive.google.com/file/d/1ZVzvmoaLbTAAhpwVa4tyuMCVw-Cf_Mz2/view?usp=sharing)
 
 ## Video Demonstration
 
-[Watch the live inference demo (2‑3 min)](<your YouTube/Google Drive video link>)
+[Watch the live inference demo (2‑3 min)](https://drive.google.com/file/d/1ZVzvmoaLbTAAhpwVa4tyuMCVw-Cf_Mz2/view?usp=sharing)
 
 ## How to Run
 
